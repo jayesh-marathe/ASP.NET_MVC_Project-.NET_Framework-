@@ -1,0 +1,123 @@
+﻿@model ASP.NET_MVC_Project__.NET_Framework_.Models.UserModel
+@{
+    ViewBag.Title = "Create User";
+}
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+<style>
+    body {
+        background: linear-gradient(to right, #667eea, #764ba2);
+    }
+
+    .form-card {
+        border-radius: 15px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+
+    .form-title {
+        font-weight: 600;
+        letter-spacing: 1px;
+    }
+
+    .btn-custom {
+        background-color: #764ba2;
+        color: white;
+    }
+
+        .btn-custom:hover {
+            background-color: #5a3d85;
+        }
+</style>
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-8">
+            <div class="card form-card p-4">
+
+                <h3 class="text-center form-title mb-4">User Registration Form</h3>
+
+                @using (Html.BeginForm())
+                {
+                    <div class="row">
+
+                        
+                        <div class="col-md-6 mb-3">
+                            @Html.Label("Name", new { @class = "form-label" })
+                            @Html.TextBox("Name", null, new { @class = "form-control", placeholder = "Enter your name" })
+                        </div>
+
+                 
+                        <div class="col-md-6 mb-3">
+                            @Html.Label("Email", new { @class = "form-label" })
+                            @Html.TextBox("Email", null, new { @class = "form-control", placeholder = "Enter your email" })
+                        </div>
+
+           
+                        <div class="col-md-6 mb-3">
+                            @Html.Label("Password", new { @class = "form-label" })
+                            @Html.Password("Password", null, new { @class = "form-control", placeholder = "Enter password" })
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+                            @Html.Label("Country", new { @class = "form-label" })
+                            @Html.DropDownList("Country",
+                                new List<SelectListItem>
+                                {
+                                    new SelectListItem { Text="Select Country", Value="" },
+                                    new SelectListItem { Text="India", Value="India"},
+                                    new SelectListItem { Text="USA", Value="USA"},
+                                    new SelectListItem { Text="UK", Value="UK"}
+                                },
+                                new { @class = "form-select" })
+                        </div>
+
+                 
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label d-block">Gender</label>
+                            <div class="form-check form-check-inline">
+                                @Html.RadioButton("Gender", "Male", false, new { @class = "form-check-input" })
+                                <label class="form-check-label">Male</label>
+                            </div>
+                            <div class="form-check form-check-inline">
+                                @Html.RadioButton("Gender", "Female", false, new { @class = "form-check-input" })
+                                <label class="form-check-label">Female</label>
+                            </div>
+                        </div>
+
+                     
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label d-block">Hobbies</label>
+                            <div class="form-check form-check-inline">
+                                @Html.CheckBox("Hobbies", false, new { value = "Reading", @class = "form-check-input" })
+                                <label class="form-check-label">Reading</label>
+                            </div>
+                            <div class="form-check form-check-inline">
+                                @Html.CheckBox("Hobbies", false, new { value = "Sports", @class = "form-check-input" })
+                                <label class="form-check-label">Sports</label>
+                            </div>
+                        </div>
+
+                        <div class="col-12 mb-3">
+                            @Html.Label("About", new { @class = "form-label" })
+                            @Html.TextArea("About", null, new { @class = "form-control", rows = "3", placeholder = "Tell something about yourself..." })
+                        </div>
+
+                    </div>
+
+                    @Html.Hidden("HiddenField", "HiddenValue")
+
+                  
+                    <div class="d-grid mt-3">
+                        <input type="submit" value="Submit" class="btn btn-custom btn-lg" />
+                    </div>
+                }
+
+                <div class="text-center mt-3">
+                    @Html.ActionLink("Back to List", "Index", null, new { @class = "btn btn-outline-dark" })
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
