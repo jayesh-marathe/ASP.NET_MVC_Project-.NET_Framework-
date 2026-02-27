@@ -1,0 +1,56 @@
+﻿@model ASP.NET_MVC_Project__.NET_Framework_.Models.StudentModel
+
+<div class="container mt-5">
+<div class="card shadow-lg college-card col-md-8 mx-auto">
+<div class="college-header">
+<h4>Add Student Record</h4> </div>
+<div class="card-body p-4">
+
+@using (Html.BeginForm())
+
+{
+
+@Html.ValidationSummary(true, "", new { @class = "text-danger text-center mb-4" })
+<div class="row justify-content-center">
+<div class="col-md-10">
+<div class="row mb-3 align-items-center">
+<div class="col-md-4 text-md-end">
+<label class="form-label mb-0"> @Html.DisplayNameFor(x => x.Name) <span class="required-star">*</span> </label>
+</div>
+
+<div class="col-md-6">
+@Html.TextBoxFor(x => x.Name, new { @class = "form-control" })
+@Html.ValidationMessageFor(x => x.Name, "", new { @class = "text-danger small" })
+</div> </div>
+
+<div class="row mb-3 align-items-center">
+<div class="col-md-4 text-md-end">
+<label class="form-label mb-0"> @Html.DisplayNameFor(x => x.Age) <span class="required-star">*</span> </label>
+</div>
+
+<div class="col-md-6">
+@Html.TextBoxFor(x => x.Age, new { @class = "form-control", type = "number" })
+@Html.ValidationMessageFor(x => x.Age, "", new { @class = "text-danger small" })
+</div> </div>
+
+<div class="row mb-4 align-items-center">
+<div class="col-md-4 text-md-end">
+<label class="form-label mb-0"> @Html.DisplayNameFor(x => x.City) <span class="required-star">*</span>
+</label> </div>
+
+<div class="col-md-6">
+@Html.TextBoxFor(x => x.City, new { @class = "form-control" })
+@Html.ValidationMessageFor(x => x.City, "", new { @class = "text-danger small" })
+</div> </div>
+
+<div class="row justify-content-center">
+<div class="col-md-4">
+<button type="submit" class="btn btn-college w-100"> Save </button>
+</div> </div>
+</div> </div>
+
+}
+
+</div>
+</div>
+</div>

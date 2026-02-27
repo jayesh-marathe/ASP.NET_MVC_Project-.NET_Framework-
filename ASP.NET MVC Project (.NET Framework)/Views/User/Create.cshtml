@@ -1,0 +1,135 @@
+﻿@model ASP.NET_MVC_Project__.NET_Framework_.Models.UserModel
+
+@{
+ViewBag.Title = "User Form";
+}
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+<style>
+body {
+background: linear-gradient(135deg, #667eea, #764ba2);
+min-height: 100vh;
+}
+
+.form-wrapper {
+max-width: 900px;
+margin: auto;
+margin-top: 60px;
+}
+
+.custom-card {
+border-radius: 20px;
+border: none;
+backdrop-filter: blur(8px);
+background: rgba(255,255,255,0.95);
+}
+
+.form-title {
+font-weight: 600;
+letter-spacing: 1px;
+}
+
+.form-label {
+font-weight: 500;
+}
+
+.form-control, .form-select {
+border-radius: 10px;
+}
+
+.btn-custom {
+border-radius: 25px;
+padding: 8px 25px;
+}
+
+.btn-main {
+background-color: #764ba2;
+color: white;
+}
+
+.btn-main:hover {
+background-color: #5a3782;
+color: white;
+}
+
+.radio-group,
+.checkbox-group {
+display: flex;
+gap: 15px;
+align-items: center;
+}
+</style>
+
+<div class="form-wrapper">
+<div class="card custom-card shadow-lg p-4">
+<h3 class="text-center mb-4 form-title"> @(Model.Id > 0 ? "Update User Details" : "User Registration Form") </h3>
+
+@using (Html.BeginForm())
+
+{
+
+@Html.HiddenFor(x => x.Id)
+<div class="row g-3">
+<div class="col-md-6">
+<label class="form-label">Full Name</label> @Html.TextBoxFor(x => x.Name, new { @class = "form-control", placeholder = "Enter your name" }) </div>
+
+
+<div class="col-md-6">
+<label class="form-label">Email Address</label> @Html.TextBoxFor(x => x.Email, new { @class = "form-control", placeholder = "Enter your email" }) </div>
+
+<div class="col-md-6">
+<label class="form-label">Password</label> @Html.PasswordFor(x => x.Password, new { @class = "form-control", placeholder = "Enter password" }) </div>
+
+<div class="col-md-6"> <label class="form-label">Country</label> @Html.DropDownListFor(x => x.Country, new List<SelectListItem>
+{ 
+new SelectListItem{ Text="India", Value="India"},
+new SelectListItem{ Text="USA", Value="USA"},
+new SelectListItem{ Text="UK", Value="UK"}
+},
+"Select Country", new { @class = "form-select" })
+</div>
+
+
+<div class="col-md-6">
+<label class="form-label d-block">Gender</label>
+<div class="radio-group">
+<div class="form-check">
+@Html.RadioButtonFor(x => x.Gender, "Male", new { @class = "form-check-input" })
+<label class="form-check-label">Male</label>
+</div>
+<div class="form-check">
+@Html.RadioButtonFor(x => x.Gender, "Female", new { @class = "form-check-input" })
+<label class="form-check-label">Female</label>
+</div>
+</div>
+</div>
+
+<div class="col-md-6">
+<label class="form-label d-block">Hobbies</label>
+<div class="checkbox-group">
+<div class="form-check">
+<input type="checkbox" class="form-check-input" name="Hobbies" value="Reading"
+@(Model.Hobbies != null && Model.Hobbies.Contains("Reading") ? "checked" : "") />
+<label class="form-check-label">Reading</label>
+</div>
+
+<div class="form-check">
+<input type="checkbox" class="form-check-input" name="Hobbies" value="Sports"
+@(Model.Hobbies != null && Model.Hobbies.Contains("Sports") ? "checked" : "") />
+<label class="form-check-label">Sports</label>
+</div> </div> </div>
+
+<div class="col-12">
+<label class="form-label">About Yourself</label>
+@Html.TextAreaFor(x => x.About, new { @class = "form-control", rows = 4, placeholder = "Write something about yourself..." })
+</div> </div>
+
+<div class="text-center mt-4">
+<input type="submit" value="@(Model.Id > 0 ? "Update Details" : "Register Now")" class="btn btn-main btn-custom me-2" />
+@Html.ActionLink("Back to List", "Index", null, new { @class = "btn btn-outline-dark btn-custom" })
+</div>
+
+}
+
+</div> </div>

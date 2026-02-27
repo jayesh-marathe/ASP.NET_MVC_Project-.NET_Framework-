@@ -1,0 +1,46 @@
+﻿@model IEnumerable<ASP.NET_MVC_Project__.NET_Framework_.Models.TeacherModel>
+
+<div class="container mt-5">
+<div class="card shadow-lg college-card col-md-10 mx-auto">
+
+<div class="college-header d-flex justify-content-between align-items-center">
+<h4 class="mb-0">Teacher Management</h4>
+<a href="/Admin/Teacher/Create" class="btn btn-light btn-sm"> + Add Teacher </a>
+</div>
+
+<div class="card-body p-4">
+<table class="table table-hover table-bordered text-center align-middle">
+<thead style="background-color:#003366; color:white;"> <tr>
+<th>Name</th>
+<th>Email</th>
+<th>Admin</th>
+<th style="width:180px;">Action</th>
+</tr>
+</thead>
+
+<tbody>
+
+@foreach (var item in Model)
+
+{
+<tr>
+<td>@item.Name</td>
+<td>@item.Email</td>
+<td>
+@(item.IsAdmin ? "Yes" : "No")
+</td>
+<td>
+<a href="/Admin/Teacher/Edit/@item.TeacherId" class="btn btn-sm btn-warning me-2"> Edit </a>
+
+
+
+<a href="/Admin/Teacher/Delete/@item.TeacherId" class="btn btn-sm btn-danger" onclick="return confirm('Are you sure you want to delete this teacher?')"> Delete </a>
+</td> </tr>
+}
+
+</tbody>
+</table>
+
+</div>
+</div>
+</div>

@@ -1,0 +1,51 @@
+﻿@model IEnumerable<ASP.NET_MVC_Project__.NET_Framework_.Models.UserModel>
+
+@{
+ViewBag.Title = "User List";
+}
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+<style>
+body {
+background-color: #f4f6f9;
+}
+
+.table-card {
+border-radius: 15px;
+box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+</style>
+
+<div class="container mt-5">
+<div class="d-flex justify-content-between align-items-center mb-4">
+<h2 class="fw-bold">User List</h2>
+@Html.ActionLink("Create New User", "Create", null, new { @class = "btn btn-primary" }) </div>
+<div class="card table-card p-3">
+
+<table class="table table-hover table-bordered align-middle text-center">
+<thead class="table-dark">
+<tr>
+<th>Name</th>
+<th>Email</th>
+<th>Gender</th>
+<th>Country</th>
+<th width="120">Action</th>
+</tr> </thead>
+
+<tbody>
+@foreach (var item in Model)
+
+{
+<tr>
+<td>@item.Name</td>
+<td>@item.Email</td>
+<td> <span class="badge bg-info text-dark">@item.Gender</span> </td>
+<td>@item.Country</td> 
+<td>
+@Html.ActionLink("Edit", "Create", new { id = item.Id }, new { @class = "btn btn-warning btn-sm me-1" })
+@Html.ActionLink("Delete", "Delete", new { id = item.Id }, new { @class = "btn btn-danger btn-sm" })
+</td> </tr>
+}
+</tbody> </table>
+</div> </div>

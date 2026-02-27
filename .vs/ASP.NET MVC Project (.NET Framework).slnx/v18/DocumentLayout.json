@@ -1,0 +1,258 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\ASP.NET_MVC_Project-.NET_Framework--MVC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6C8FF619-E173-4EB8-93ED-E6B0F6CEEF3F}|ASP.NET MVC Project (.NET Framework)\\ASP.NET MVC Project (.NET Framework).csproj|c:\\production_cmp\\production_cmp_sychronise_process\\backup_code\\asp.net_mvc_project-.net_framework--mvc\\asp.net mvc project (.net framework)\\views\\student\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6C8FF619-E173-4EB8-93ED-E6B0F6CEEF3F}|ASP.NET MVC Project (.NET Framework)\\ASP.NET MVC Project (.NET Framework).csproj|solutionrelative:asp.net mvc project (.net framework)\\views\\student\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C8FF619-E173-4EB8-93ED-E6B0F6CEEF3F}|ASP.NET MVC Project (.NET Framework)\\ASP.NET MVC Project (.NET Framework).csproj|c:\\production_cmp\\production_cmp_sychronise_process\\backup_code\\asp.net_mvc_project-.net_framework--mvc\\asp.net mvc project (.net framework)\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6C8FF619-E173-4EB8-93ED-E6B0F6CEEF3F}|ASP.NET MVC Project (.NET Framework)\\ASP.NET MVC Project (.NET Framework).csproj|solutionrelative:asp.net mvc project (.net framework)\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C8FF619-E173-4EB8-93ED-E6B0F6CEEF3F}|ASP.NET MVC Project (.NET Framework)\\ASP.NET MVC Project (.NET Framework).csproj|c:\\production_cmp\\production_cmp_sychronise_process\\backup_code\\asp.net_mvc_project-.net_framework--mvc\\asp.net mvc project (.net framework)\\views\\user\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6C8FF619-E173-4EB8-93ED-E6B0F6CEEF3F}|ASP.NET MVC Project (.NET Framework)\\ASP.NET MVC Project (.NET Framework).csproj|solutionrelative:asp.net mvc project (.net framework)\\views\\user\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C8FF619-E173-4EB8-93ED-E6B0F6CEEF3F}|ASP.NET MVC Project (.NET Framework)\\ASP.NET MVC Project (.NET Framework).csproj|c:\\production_cmp\\production_cmp_sychronise_process\\backup_code\\asp.net_mvc_project-.net_framework--mvc\\asp.net mvc project (.net framework)\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6C8FF619-E173-4EB8-93ED-E6B0F6CEEF3F}|ASP.NET MVC Project (.NET Framework)\\ASP.NET MVC Project (.NET Framework).csproj|solutionrelative:asp.net mvc project (.net framework)\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C8FF619-E173-4EB8-93ED-E6B0F6CEEF3F}|ASP.NET MVC Project (.NET Framework)\\ASP.NET MVC Project (.NET Framework).csproj|c:\\production_cmp\\production_cmp_sychronise_process\\backup_code\\asp.net_mvc_project-.net_framework--mvc\\asp.net mvc project (.net framework)\\views\\student\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6C8FF619-E173-4EB8-93ED-E6B0F6CEEF3F}|ASP.NET MVC Project (.NET Framework)\\ASP.NET MVC Project (.NET Framework).csproj|solutionrelative:asp.net mvc project (.net framework)\\views\\student\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C8FF619-E173-4EB8-93ED-E6B0F6CEEF3F}|ASP.NET MVC Project (.NET Framework)\\ASP.NET MVC Project (.NET Framework).csproj|C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\ASP.NET_MVC_Project-.NET_Framework--MVC\\asp.net mvc project (.net framework)\\models\\studentmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C8FF619-E173-4EB8-93ED-E6B0F6CEEF3F}|ASP.NET MVC Project (.NET Framework)\\ASP.NET MVC Project (.NET Framework).csproj|solutionrelative:asp.net mvc project (.net framework)\\models\\studentmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C8FF619-E173-4EB8-93ED-E6B0F6CEEF3F}|ASP.NET MVC Project (.NET Framework)\\ASP.NET MVC Project (.NET Framework).csproj|C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\ASP.NET_MVC_Project-.NET_Framework--MVC\\asp.net mvc project (.net framework)\\helpers\\cryptohelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C8FF619-E173-4EB8-93ED-E6B0F6CEEF3F}|ASP.NET MVC Project (.NET Framework)\\ASP.NET MVC Project (.NET Framework).csproj|solutionrelative:asp.net mvc project (.net framework)\\helpers\\cryptohelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C8FF619-E173-4EB8-93ED-E6B0F6CEEF3F}|ASP.NET MVC Project (.NET Framework)\\ASP.NET MVC Project (.NET Framework).csproj|C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\ASP.NET_MVC_Project-.NET_Framework--MVC\\asp.net mvc project (.net framework)\\filters\\logfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C8FF619-E173-4EB8-93ED-E6B0F6CEEF3F}|ASP.NET MVC Project (.NET Framework)\\ASP.NET MVC Project (.NET Framework).csproj|solutionrelative:asp.net mvc project (.net framework)\\filters\\logfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C8FF619-E173-4EB8-93ED-E6B0F6CEEF3F}|ASP.NET MVC Project (.NET Framework)\\ASP.NET MVC Project (.NET Framework).csproj|C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\ASP.NET_MVC_Project-.NET_Framework--MVC\\asp.net mvc project (.net framework)\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C8FF619-E173-4EB8-93ED-E6B0F6CEEF3F}|ASP.NET MVC Project (.NET Framework)\\ASP.NET MVC Project (.NET Framework).csproj|solutionrelative:asp.net mvc project (.net framework)\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C8FF619-E173-4EB8-93ED-E6B0F6CEEF3F}|ASP.NET MVC Project (.NET Framework)\\ASP.NET MVC Project (.NET Framework).csproj|c:\\production_cmp\\production_cmp_sychronise_process\\backup_code\\asp.net_mvc_project-.net_framework--mvc\\asp.net mvc project (.net framework)\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C8FF619-E173-4EB8-93ED-E6B0F6CEEF3F}|ASP.NET MVC Project (.NET Framework)\\ASP.NET MVC Project (.NET Framework).csproj|solutionrelative:asp.net mvc project (.net framework)\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C8FF619-E173-4EB8-93ED-E6B0F6CEEF3F}|ASP.NET MVC Project (.NET Framework)\\ASP.NET MVC Project (.NET Framework).csproj|c:\\production_cmp\\production_cmp_sychronise_process\\backup_code\\asp.net_mvc_project-.net_framework--mvc\\asp.net mvc project (.net framework)\\areas\\admin\\views\\teacher\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6C8FF619-E173-4EB8-93ED-E6B0F6CEEF3F}|ASP.NET MVC Project (.NET Framework)\\ASP.NET MVC Project (.NET Framework).csproj|solutionrelative:asp.net mvc project (.net framework)\\areas\\admin\\views\\teacher\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C8FF619-E173-4EB8-93ED-E6B0F6CEEF3F}|ASP.NET MVC Project (.NET Framework)\\ASP.NET MVC Project (.NET Framework).csproj|c:\\production_cmp\\production_cmp_sychronise_process\\backup_code\\asp.net_mvc_project-.net_framework--mvc\\asp.net mvc project (.net framework)\\areas\\admin\\views\\teacher\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6C8FF619-E173-4EB8-93ED-E6B0F6CEEF3F}|ASP.NET MVC Project (.NET Framework)\\ASP.NET MVC Project (.NET Framework).csproj|solutionrelative:asp.net mvc project (.net framework)\\areas\\admin\\views\\teacher\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C8FF619-E173-4EB8-93ED-E6B0F6CEEF3F}|ASP.NET MVC Project (.NET Framework)\\ASP.NET MVC Project (.NET Framework).csproj|c:\\production_cmp\\production_cmp_sychronise_process\\backup_code\\asp.net_mvc_project-.net_framework--mvc\\asp.net mvc project (.net framework)\\areas\\admin\\views\\teacher\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6C8FF619-E173-4EB8-93ED-E6B0F6CEEF3F}|ASP.NET MVC Project (.NET Framework)\\ASP.NET MVC Project (.NET Framework).csproj|solutionrelative:asp.net mvc project (.net framework)\\areas\\admin\\views\\teacher\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C8FF619-E173-4EB8-93ED-E6B0F6CEEF3F}|ASP.NET MVC Project (.NET Framework)\\ASP.NET MVC Project (.NET Framework).csproj|c:\\production_cmp\\production_cmp_sychronise_process\\backup_code\\asp.net_mvc_project-.net_framework--mvc\\asp.net mvc project (.net framework)\\areas\\admin\\controllers\\teachercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C8FF619-E173-4EB8-93ED-E6B0F6CEEF3F}|ASP.NET MVC Project (.NET Framework)\\ASP.NET MVC Project (.NET Framework).csproj|solutionrelative:asp.net mvc project (.net framework)\\areas\\admin\\controllers\\teachercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\ASP.NET_MVC_Project-.NET_Framework--MVC\\ASP.NET MVC Project (.NET Framework)\\Views\\User\\Create.cshtml",
+              "RelativeDocumentMoniker": "ASP.NET MVC Project (.NET Framework)\\Views\\User\\Create.cshtml",
+              "ToolTip": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\ASP.NET_MVC_Project-.NET_Framework--MVC\\ASP.NET MVC Project (.NET Framework)\\Views\\User\\Create.cshtml",
+              "RelativeToolTip": "ASP.NET MVC Project (.NET Framework)\\Views\\User\\Create.cshtml",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAAABUAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-27T19:52:21.441Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\ASP.NET_MVC_Project-.NET_Framework--MVC\\ASP.NET MVC Project (.NET Framework)\\Views\\User\\Index.cshtml",
+              "RelativeDocumentMoniker": "ASP.NET MVC Project (.NET Framework)\\Views\\User\\Index.cshtml",
+              "ToolTip": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\ASP.NET_MVC_Project-.NET_Framework--MVC\\ASP.NET MVC Project (.NET Framework)\\Views\\User\\Index.cshtml",
+              "RelativeToolTip": "ASP.NET MVC Project (.NET Framework)\\Views\\User\\Index.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-27T19:52:30.038Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\ASP.NET_MVC_Project-.NET_Framework--MVC\\ASP.NET MVC Project (.NET Framework)\\Views\\Student\\Index.cshtml",
+              "RelativeDocumentMoniker": "ASP.NET MVC Project (.NET Framework)\\Views\\Student\\Index.cshtml",
+              "ToolTip": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\ASP.NET_MVC_Project-.NET_Framework--MVC\\ASP.NET MVC Project (.NET Framework)\\Views\\Student\\Index.cshtml",
+              "RelativeToolTip": "ASP.NET MVC Project (.NET Framework)\\Views\\Student\\Index.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAA0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-27T19:50:24.7Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\ASP.NET_MVC_Project-.NET_Framework--MVC\\ASP.NET MVC Project (.NET Framework)\\Views\\Student\\Edit.cshtml",
+              "RelativeDocumentMoniker": "ASP.NET MVC Project (.NET Framework)\\Views\\Student\\Edit.cshtml",
+              "ToolTip": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\ASP.NET_MVC_Project-.NET_Framework--MVC\\ASP.NET MVC Project (.NET Framework)\\Views\\Student\\Edit.cshtml",
+              "RelativeToolTip": "ASP.NET MVC Project (.NET Framework)\\Views\\Student\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-27T19:46:44.185Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\ASP.NET_MVC_Project-.NET_Framework--MVC\\ASP.NET MVC Project (.NET Framework)\\Views\\Student\\Create.cshtml",
+              "RelativeDocumentMoniker": "ASP.NET MVC Project (.NET Framework)\\Views\\Student\\Create.cshtml",
+              "ToolTip": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\ASP.NET_MVC_Project-.NET_Framework--MVC\\ASP.NET MVC Project (.NET Framework)\\Views\\Student\\Create.cshtml",
+              "RelativeToolTip": "ASP.NET MVC Project (.NET Framework)\\Views\\Student\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-27T19:41:58.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\ASP.NET_MVC_Project-.NET_Framework--MVC\\ASP.NET MVC Project (.NET Framework)\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "ASP.NET MVC Project (.NET Framework)\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\ASP.NET_MVC_Project-.NET_Framework--MVC\\ASP.NET MVC Project (.NET Framework)\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "ASP.NET MVC Project (.NET Framework)\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAkwGEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T19:40:04.976Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\ASP.NET_MVC_Project-.NET_Framework--MVC\\ASP.NET MVC Project (.NET Framework)\\Areas\\Admin\\Views\\Teacher\\Index.cshtml",
+              "RelativeDocumentMoniker": "ASP.NET MVC Project (.NET Framework)\\Areas\\Admin\\Views\\Teacher\\Index.cshtml",
+              "ToolTip": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\ASP.NET_MVC_Project-.NET_Framework--MVC\\ASP.NET MVC Project (.NET Framework)\\Areas\\Admin\\Views\\Teacher\\Index.cshtml",
+              "RelativeToolTip": "ASP.NET MVC Project (.NET Framework)\\Areas\\Admin\\Views\\Teacher\\Index.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACwAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-27T19:37:17.163Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\ASP.NET_MVC_Project-.NET_Framework--MVC\\ASP.NET MVC Project (.NET Framework)\\Areas\\Admin\\Views\\Teacher\\Create.cshtml",
+              "RelativeDocumentMoniker": "ASP.NET MVC Project (.NET Framework)\\Areas\\Admin\\Views\\Teacher\\Create.cshtml",
+              "ToolTip": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\ASP.NET_MVC_Project-.NET_Framework--MVC\\ASP.NET MVC Project (.NET Framework)\\Areas\\Admin\\Views\\Teacher\\Create.cshtml",
+              "RelativeToolTip": "ASP.NET MVC Project (.NET Framework)\\Areas\\Admin\\Views\\Teacher\\Create.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-27T19:19:59.261Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TeacherController.cs",
+              "DocumentMoniker": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\ASP.NET_MVC_Project-.NET_Framework--MVC\\ASP.NET MVC Project (.NET Framework)\\Areas\\Admin\\Controllers\\TeacherController.cs",
+              "RelativeDocumentMoniker": "ASP.NET MVC Project (.NET Framework)\\Areas\\Admin\\Controllers\\TeacherController.cs",
+              "ToolTip": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\ASP.NET_MVC_Project-.NET_Framework--MVC\\ASP.NET MVC Project (.NET Framework)\\Areas\\Admin\\Controllers\\TeacherController.cs",
+              "RelativeToolTip": "ASP.NET MVC Project (.NET Framework)\\Areas\\Admin\\Controllers\\TeacherController.cs",
+              "ViewState": "AgIAAJEAAAAAAAAAAAAAAJEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T19:18:09.15Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\ASP.NET_MVC_Project-.NET_Framework--MVC\\ASP.NET MVC Project (.NET Framework)\\Areas\\Admin\\Views\\Teacher\\Edit.cshtml",
+              "RelativeDocumentMoniker": "ASP.NET MVC Project (.NET Framework)\\Areas\\Admin\\Views\\Teacher\\Edit.cshtml",
+              "ToolTip": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\ASP.NET_MVC_Project-.NET_Framework--MVC\\ASP.NET MVC Project (.NET Framework)\\Areas\\Admin\\Views\\Teacher\\Edit.cshtml",
+              "RelativeToolTip": "ASP.NET MVC Project (.NET Framework)\\Areas\\Admin\\Views\\Teacher\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-27T19:15:25.559Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StudentModel.cs",
+              "DocumentMoniker": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\ASP.NET_MVC_Project-.NET_Framework--MVC\\ASP.NET MVC Project (.NET Framework)\\Models\\StudentModel.cs",
+              "RelativeDocumentMoniker": "ASP.NET MVC Project (.NET Framework)\\Models\\StudentModel.cs",
+              "ToolTip": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\ASP.NET_MVC_Project-.NET_Framework--MVC\\ASP.NET MVC Project (.NET Framework)\\Models\\StudentModel.cs",
+              "RelativeToolTip": "ASP.NET MVC Project (.NET Framework)\\Models\\StudentModel.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwBcAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T14:36:15.546Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CryptoHelper.cs",
+              "DocumentMoniker": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\ASP.NET_MVC_Project-.NET_Framework--MVC\\ASP.NET MVC Project (.NET Framework)\\Helpers\\CryptoHelper.cs",
+              "RelativeDocumentMoniker": "ASP.NET MVC Project (.NET Framework)\\Helpers\\CryptoHelper.cs",
+              "ToolTip": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\ASP.NET_MVC_Project-.NET_Framework--MVC\\ASP.NET MVC Project (.NET Framework)\\Helpers\\CryptoHelper.cs",
+              "RelativeToolTip": "ASP.NET MVC Project (.NET Framework)\\Helpers\\CryptoHelper.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T14:35:56.459Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LogFilter.cs",
+              "DocumentMoniker": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\ASP.NET_MVC_Project-.NET_Framework--MVC\\ASP.NET MVC Project (.NET Framework)\\Filters\\LogFilter.cs",
+              "RelativeDocumentMoniker": "ASP.NET MVC Project (.NET Framework)\\Filters\\LogFilter.cs",
+              "ToolTip": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\ASP.NET_MVC_Project-.NET_Framework--MVC\\ASP.NET MVC Project (.NET Framework)\\Filters\\LogFilter.cs",
+              "RelativeToolTip": "ASP.NET MVC Project (.NET Framework)\\Filters\\LogFilter.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T14:35:36.402Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\ASP.NET_MVC_Project-.NET_Framework--MVC\\ASP.NET MVC Project (.NET Framework)\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "ASP.NET MVC Project (.NET Framework)\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Production_Cmp\\Production_Cmp_Sychronise_Process\\Backup_Code\\ASP.NET_MVC_Project-.NET_Framework--MVC\\ASP.NET MVC Project (.NET Framework)\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "ASP.NET MVC Project (.NET Framework)\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAowBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T14:34:55.95Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
